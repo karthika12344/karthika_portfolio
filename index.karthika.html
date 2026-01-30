@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Karthika T | Java Full Stack Developer</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top, #0f172a, #1e293b);
+      color: #e2e8f0;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+    }
+
+    .navbar h2 {
+      color: #38bdf8;
+    }
+
+    .nav-links a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #60a5fa;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 80px 20px;
+    }
+
+    .hero-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+    }
+
+    .hero-left {
+      flex: 1;
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #3b82f6;
+      box-shadow: 0 0 40px rgba(59,130,246,0.6);
+    }
+
+    .hero-right {
+      flex: 2;
+    }
+
+    .hero-right h1 {
+      font-size: 52px;
+      background: linear-gradient(to right, #3b82f6, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-right h3 {
+      color: #60a5fa;
+      margin-bottom: 15px;
+    }
+
+    .hero-right p {
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    .info {
+      display: flex;
+      gap: 15px;
+      margin: 25px 0;
+      flex-wrap: wrap;
+    }
+
+    .info div {
+      background: #1e293b;
+      padding: 10px 20px;
+      border-radius: 25px;
+      border: 1px solid rgba(56,189,248,0.6);
+      box-shadow: 0 0 12px rgba(56,189,248,0.3);
+      font-size: 14px;
+    }
+
+    .btn {
+      padding: 14px 30px;
+      border-radius: 30px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(to right, #3b82f6, #06b6d4);
+      color: #1e293b;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #38bdf8;
+      color: #60a5fa;
+    }
+
+    .btn-outline:hover {
+      background: #06b6d4;
+      color: #1e293b;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 35px;
+      margin: 30px auto;
+      max-width: 900px;
+      background: #1e293b;
+      border-radius: 16px;
+      border: 1px solid rgba(56,189,248,0.5);
+      box-shadow:
+        0 0 18px rgba(56,189,248,0.25),
+        0 0 45px rgba(56,189,248,0.15);
+      transition: 0.3s;
+    }
+
+    section:hover {
+      box-shadow:
+        0 0 28px rgba(56,189,248,0.45),
+        0 0 65px rgba(56,189,248,0.25);
+    }
+
+    section h2 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 20px;
+      color: #60a5fa;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px;
+      background: linear-gradient(to right, #1e293b, #0f172a);
+      color: #60a5fa;
+      margin-top: 40px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .hero-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-pic {
+        width: 200px;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <h2>Portfolio</h2>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- HERO / HOME -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-left">
+        <img src="c:\Users\selvi\Downloads\WhatsApp Image 2026-01-30 at 1.13.25 PM.jpeg." alt="Karthika Photo" class="profile-pic">
+      </div>
+      <div class="hero-right">
+        <h1>Karthika T</h1>
+        <h3>Java Full Stack Developer (Fresher)</h3>
+        <p>
+          I am Java Full Stack Development student with basic knowledge of Java, Spring Boot, HTML, CSS, JavaScript, and MySQL. 
+          I am looking for an entry-level opportunity to learn, improve my skills, and gain practical industry experience.
+        </p>
+        <div class="info">
+          <div>📍 Villupuram, India</div>
+          <div>📧 karthikathanikavel2005@gmail.com</div>
+          <div>📞 +91 9791549123</div>
+        </div>
+        <div class="buttons">
+          <a href="c:\Users\selvi\OneDrive\Attachments\Documents\kavi\karthika.resume.pdf" download>
+            <button class="btn btn-primary">⬇ Download Resume</button>
+          </a>
+          <a href="#contact">
+            <button class="btn btn-outline">📩 Contact Me</button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Karthika Thanikavel, a BCA graduate with a strong interest in full stack development. 
+      I have hands-on experience in building applications using Java, Spring Boot, HTML, CSS, JavaScript, and MySQL. 
+      I am eager to apply my skills in a professional environment and learn through real-world projects.
+    </p>  
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java</li>
+      <li>Spring Boot</li>
+      <li>HTML, CSS, JavaScript</li>
+      <li>MySQL</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <h3>Event Management System</h3>
+    <p>Developed a web application to manage events and user registrations.
+      Implemented CRUD operations and REST APIs for backend functionality.
+      Designed responsive UI using HTML, CSS, and JavaScript.
+    </p>
+
+    <h3>Online Quiz Application</h3>
+    <p>Built an interactive quiz application with score calculation.
+      Implemented frontend logic and backend API integration.
+      Stored and managed quiz data using database queries.
+    </p>
+
+    <h3>Real Estate Website</h3>
+    <p>Developed a real estate listing web application.
+      Implemented search and filter functionality for properties.
+      Designed responsive UI with full stack architecture.
+    </p>
+    <a href="https://github.com/karthika12344/quize-QOP" target="_blank">
+      GitHub Link
+    </a>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: karthikathanikavel@gmail.com</p>
+    <p>GitHub: https://github.com/karthika12344</p>
+    <p>LinkedIn: https://www.linkedin.com/in/karthika-t-257371321</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Karthika</p>
+  </footer>
+
+</body>
+</html>
